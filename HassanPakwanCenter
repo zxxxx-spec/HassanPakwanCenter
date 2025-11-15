@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hassan Pakwan Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #000;
+      color: #f8c444;
+    }
+    header {
+      background: #000;
+      color: #f8c444;
+      padding: 50px 20px;
+      text-align: center;
+      border-bottom: 2px solid #f8c444;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      font-weight: 700;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    .section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+      text-align: center;
+      color: #f8c444;
+    }
+    .menu-item {
+      background: #1a1a1a;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(248,196,68,0.3);
+    }
+    .menu-item h3 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+    }
+    .menu-item p {
+      margin-top: 8px;
+      font-size: 16px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 20px;
+      box-shadow: 0 4px 12px rgba(248,196,68,0.3);
+    }
+    .contact-btn {
+      display: block;
+      width: 80%;
+      max-width: 350px;
+      margin: 30px auto;
+      padding: 15px;
+      background: #f8c444;
+      color: #000;
+      text-align: center;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .contact-btn:hover {
+      background: #e6b800;
+    }
+    footer {
+      background: #111;
+      color: #f8c444;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 2px solid #f8c444;
+    }
+    .bio, .discount {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 12px;
+      margin: 25px 0;
+      text-align: center;
+    }
+    .bio p, .discount p {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hassan Pakwan Center</h1>
+    <p>Specialists in Daig Making & Catering – Ancholi, Karachi</p>
+  </header>
+
+  <section class="section">
+    <h2>Our Daig Menu</h2>
+
+    <div class="menu-item">
+      <h3>Chicken Biryani Daig</h3>
+      <p>30 Person, 50 Person, 70 Person, 100 Person Options Available</p>
+    </div>
+
+    <div class="menu-item">
+      <h3>Chicken Qorma Daig</h3>
+      <p>Served with Naan – Perfect for Events & Family Gatherings</p>
+    </div>
+
+    <div class="menu-item">
+      <h3>Beef Pulao / Haleem Daig</h3>
+      <p>High Quality Ingredients & Full Quantity Guarantee</p>
+    </div>
+  </section>
+
+  <section class="section gallery">
+    <h2>Gallery</h2>
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8ZGFpZ3x8MHx8fHwxNjYyNjkzNTc4&ixlib=rb-4.0.3&q=80&w=800" alt="Daig Image 1" />
+    <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8ZGFpZ3x8MHx8fHwxNjYyNjkzNTc4&ixlib=rb-4.0.3&q=80&w=800" alt="Daig Image 2" />
+    <img src="https://images.unsplash.com/photo-1600891964672-4f1d0f3e2b48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8ZGFpZ3x8MHx8fHwxNjYyNjkzNTc4&ixlib=rb-4.0.3&q=80&w=800" alt="Daig Image 3" />
+  </section>
+
+  <section class="section bio">
+    <h2>About Us</h2>
+    <p>
+      Hassan Pakwan Center is a trusted name in Ancholi Karachi for daig making services. 
+      We specialize in large event catering including weddings, niaz, gatherings, and corporate events. 
+      Our commitment is to provide premium taste, hygiene, and full quantity in every daig.
+    </p>
+  </section>
+
+  <section class="section discount">
+    <h2>Special Discount</h2>
+    <p>
+      🎉 Order this month and get <strong>10% off</strong> on all daig orders over 50 persons! 
+      Contact us on WhatsApp to claim your discount.
+    </p>
+  </section>
+
+  <section class="section">
+    <a class="contact-btn" href="https://wa.me/923405995152" target="_blank">
+      WhatsApp Order Now
+    </a>
+  </section>
+
+  <footer>
+    Hassan Pakwan Center © 2025 | Ancholi, Karachi | Contact: 0331-9212275 | 0300-9212275 | 0340-5995152
+  </footer>
+</body>
+</html>
